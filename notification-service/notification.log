@@ -1,0 +1,9 @@
+2026/05/14 13:47:54 Notification Service starting...
+2026/05/14 13:47:54 Connected to NATS
+2026/05/14 13:47:54 Connected to Redis
+2026/05/14 13:47:54 Worker pool started with 3 workers
+2026/05/14 13:47:54 Subscribed to: doctors.created
+2026/05/14 13:47:54 Subscribed to: appointments.created
+2026/05/14 13:47:54 Subscribed to: appointments.status_updated
+2026/05/14 13:47:54 Notification Service is running. Waiting for events...
+2026/05/14 13:47:54 Press Ctrl+C to stop
